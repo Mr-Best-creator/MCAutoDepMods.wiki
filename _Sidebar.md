@@ -1,7 +1,7 @@
 # MCAutoDepMods
-* [Home](https://github.com/Mr-Best-creator/MCAutoDepMods/wiki)
+* [[Home]]
   * 日本語
-    * システム要件
+    * [[システム要件]]
     * ライセンス
     * アップデートログ
       * 1.0.0
