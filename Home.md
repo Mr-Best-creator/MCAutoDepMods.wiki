@@ -1,4 +1,4 @@
-MCAutoDepModsのwikiへようこそ! Welcome to the MCAutoDepMods wiki!   
+**MCAutoDepModsのwikiへようこそ!   Welcome to the MCAutoDepMods wiki!**   
 Minecraft　1.21.1 Mods loader "fabric" & "neoforge"のmodsディレクトリを読み取り不足している依存関係を表示できるように開発しました   
 いつも通りあまりテストは行われていません   
 一応問題なく動くことは確認していますが、見つかっていないバグでプログラムが停止する可能性があります   
